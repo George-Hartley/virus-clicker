@@ -1,0 +1,28 @@
+#grid {
+    display: grid;
+    grid-template-columns: repeat(10,70px);
+    grid-template-rows: repeat(10,70px);
+    gap: 2px;
+}
+
+.node {
+    background: #353333;
+    border: 1px solid #999; 
+}
+
+
+.node:hover {
+    background: #575454;
+    border: 1px solid #999; 
+}
+
+
+.node.infected {
+    background: rgb(255, 0, 0);
+    border: 1px solid #999; 
+}
+
+.node.infected:hover {
+    background: rgb(202, 45, 45);
+    border: 1px solid #999; 
+}
